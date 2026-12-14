@@ -1,0 +1,29 @@
+{
+  "name": "dsh-dock-bounce",
+  "version": "1.0.0",
+  "description": "Bounce the DeepSeek Harness macOS Dock icon when a task finishes, errors, or asks for approval. Requires a one-time Electron main-process patch (see README).",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "macos",
+    "dock",
+    "notifications",
+    "cordis-plugin"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts/patch-main.mjs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
